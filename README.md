@@ -3,12 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Lead+Software+Engineer+%40+Elexi+%28Augustory%29;SE+%2F+Entrepreneur+in+Residence+%40+Augustory%2C+Corp.;Creator+of+MCPGuard+%E2%80%94+MCP+AI+Security+Gateway;TypeScript+%7C+Go+%7C+Python+%7C+PostgreSQL+RLS+%7C+AI+Infra" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  I build software for business operations, internal workflows and customer-facing products.<br/>
-  Focused on practical architecture, reliable execution and systems that hold up under real constraints.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Lead+Software+Engineer+%40+Elexi+%28Augustory%29;SE+%2F+Entrepreneur+in+Residence+%40+Augustory%2C+Corp.;Creator+of+MCPGuard+%E2%80%94+MCP+AI+Security+Gateway;TypeScript+%7C+Go+%7C+Python+%7C+PostgreSQL+RLS+%7C+AI" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,15 +12,9 @@
   <a href="https://medium.com/@yoosuf01"><img src="https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-Core-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-Core-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-Core-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-Core-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js%20%2F%20RN-Web%20%26%20Mobile-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-RLS%20%26%20Ledgers-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker%20%2F%20AWS-Infra-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
+---
+
+I build software for business operations, internal workflows and customer-facing products—focused on practical architecture, reliable execution and systems that hold up under real constraints.
 
 ### What I Build
 
