@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A5F,100:0D1117&height=220&section=header&text=Yoosuf%20Husain&fontSize=44&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Lead%20Software%20Engineer%20%7C%20Full-Stack%20%7C%20Distributed%20Systems%20%7C%20AI&descAlignY=56&descSize=16&descColor=8B949E" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A5F,100:0D1117&height=220&section=header&text=Yoosuf%20Husain&fontSize=44&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%7C%20Distributed%20Systems%20%7C%20AI&descAlignY=56&descSize=16&descColor=8B949E" width="100%" />
 </p>
 
 <p align="center">
@@ -23,6 +23,20 @@ I build software for business operations, internal workflows and customer-facing
 - **Backend & Telemetry:** Distributed APIs, BullMQ/Redis workers, webhook pipelines and MQTT/WebSocket real-time streaming.
 - **Enterprise Integrations:** SAP ERP, Zoho CRM/Desk, 3CX telephony and AI-assisted document automation pipelines.
 - **Full-Stack & Mobile:** Production delivery across Next.js, React Native (Expo), Node.js, Go, Python and PostgreSQL.
+
+### Tech Stack
+
+**Languages, Frameworks & Data**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,go,python,fastapi,postgres,redis,prisma&perline=10&theme=dark" />
+</p>
+
+**Cloud, Infra & Observability**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,terraform,cloudflare,githubactions,prometheus,grafana&perline=9&theme=dark" />
+</p>
 
 ### My Approach
 
